@@ -339,8 +339,8 @@ id, err := strconv.Atoi(os.Args[2])
 
 ## 🤝 Testing & Feedback
 
-### Peer Testing Session 1 - [Date]
-**Tester:** [Name]
+### Peer Testing Session 1 - 0ct 2 2025
+**Tester:** Ian Kabaka
 
 **What worked:**
 - Setup instructions were clear
@@ -354,24 +354,6 @@ id, err := strconv.Atoi(os.Args[2])
 **Changes made:**
 - Added "Data Storage" section to README explaining `tasks.json`
 - Added note that IDs are permanent (don't reuse deleted IDs)
-
----
-
-### Peer Testing Session 2 - [Date]
-**Tester:** [Name]
-
-**What worked:**
-- Code comments were helpful
-- Liked comparing Go patterns to JavaScript
-
-**What didn't work:**
-- Got "command not found" error when trying `./taskmanager`
-- Didn't know about `go build` step
-
-**Changes made:**
-- Clarified `go run` vs `go build` in setup instructions
-- Added note about `.exe` extension on Windows
-
 ---
 
 ## ✅ Project Checklist
